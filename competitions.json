@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:28:03+00:00",
+ "updated": "2026-11-30T09:03:44+00:00",
  "sources": [
   "CFJJB",
   "Smoothcomp",
@@ -7,41 +7,6 @@
  ],
  "errors": [],
  "events": [
-  {
-   "title": "Paris Fall International Open IBJJF Jiu-jitsu Championship",
-   "start": "2026-11-28",
-   "end": "2026-11-29",
-   "city": "Paris",
-   "venue": "Salle Charpy - Stade Charléty",
-   "source": "CFJJB",
-   "url": "https://ibjjf.com/events/paris-fall-international-open-ibjjf-jiu-jitsu-championship-2026",
-   "tags": [
-    "GI",
-    "NO GI"
-   ]
-  },
-  {
-   "title": "ADCC FRANCE Open 2026",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "city": "Paris",
-   "venue": "",
-   "source": "Smoothcomp",
-   "url": "https://smoothcomp.com/fr/event/35588",
-   "tags": []
-  },
-  {
-   "title": "AIGA",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "city": "Nantes",
-   "venue": "",
-   "source": "Smoothcomp",
-   "url": "https://smoothcomp.com/fr/event/35151",
-   "tags": [
-    "NO GI"
-   ]
-  },
   {
    "title": "Open de Nice GI / NO-GI / KIDS de jiu-jitsu Brésilien",
    "start": "2026-12-05",
