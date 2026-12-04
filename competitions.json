@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:12:00+00:00",
+ "updated": "2026-12-04T11:04:09Z",
  "sources": [
   "CFJJB",
   "Smoothcomp",
@@ -213,6 +213,16 @@
    ]
   },
   {
+   "title": "Cross Fight Championship 3",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "city": "Montbéliard",
+   "venue": "",
+   "source": "Smoothcomp",
+   "url": "https://smoothcomp.com/fr/event/37008",
+   "tags": []
+  },
+  {
    "title": "NOVA GP",
    "start": "2027-02-06",
    "end": "2027-02-06",
@@ -352,7 +362,7 @@
    "city": "Nantes",
    "venue": "Stade Pierre Quinon",
    "source": "CFJJB",
-   "url": "https://cfjjb.com/competitions/calendrier-competitions",
+   "url": "https://cfjjb.com/competitions/info/74e85e6a-bf1b-4dd1-a75c-5bee65ec46a7/adulte-gi",
    "tags": [
     "GI",
     "NO GI",
@@ -391,7 +401,7 @@
    "city": "Bordeaux",
    "venue": "Salle des Sports Jean Dauguet",
    "source": "CFJJB",
-   "url": "https://cfjjb.com/competitions/calendrier-competitions",
+   "url": "https://cfjjb.com/competitions/info/e610bebe-ee7c-4049-ba04-2dc78606c188/adulte-gi",
    "tags": [
     "GI",
     "NO GI",
@@ -405,7 +415,7 @@
    "city": "Orléans",
    "venue": "Palais des sports d'Orleans",
    "source": "CFJJB",
-   "url": "https://cfjjb.com/competitions/calendrier-competitions",
+   "url": "https://cfjjb.com/competitions/info/72cbaf01-034d-4de7-827d-d00b5c1051c6/adulte-gi",
    "tags": [
     "GI",
     "NO GI",
