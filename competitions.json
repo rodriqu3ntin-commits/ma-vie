@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:01:30Z",
+ "updated": "2026-12-07T12:34:46Z",
  "sources": [
   "CFJJB",
   "Smoothcomp",
@@ -7,18 +7,6 @@
  ],
  "errors": [],
  "events": [
-  {
-   "title": "GNC TOUR 26/27 - TOURNOI DE FONTENAY S/BOIS",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "city": "Fontenay-sous-Bois",
-   "venue": "",
-   "source": "Smoothcomp",
-   "url": "https://smoothcomp.com/fr/event/35156",
-   "tags": [
-    "GI"
-   ]
-  },
   {
    "title": "Championnat de France \"Elite\" GI : Adultes & U18 + Open NO-GI",
    "start": "2026-12-12",
@@ -322,7 +310,7 @@
    "city": "Marseille",
    "venue": "Palais des sports",
    "source": "CFJJB",
-   "url": "https://cfjjb.com/competitions/calendrier-competitions",
+   "url": "https://cfjjb.com/competitions/info/d5692a17-940b-4140-81d9-3e01c2e98fb3/adulte-gi",
    "tags": [
     "GI",
     "NO GI",
