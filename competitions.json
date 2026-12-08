@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:34:46Z",
+ "updated": "2026-12-08T10:46:15Z",
  "sources": [
   "CFJJB",
   "Smoothcomp",
@@ -109,6 +109,18 @@
     "GI",
     "NO GI",
     "Kids"
+   ]
+  },
+  {
+   "title": "Stage de Jiu-Jitsu Brésilien – Préparation au Championnat d’Europe",
+   "start": "2026-12-26",
+   "end": "2026-12-30",
+   "city": "Paris",
+   "venue": "",
+   "source": "France Judo",
+   "url": "https://francejujitsu.smoothcomp.com/fr/event/37075",
+   "tags": [
+    "GI"
    ]
   },
   {
@@ -297,11 +309,7 @@
    "venue": "Aréna Béthune",
    "source": "CFJJB",
    "url": "https://cfjjb.com/competitions/calendrier-competitions",
-   "tags": [
-    "GI",
-    "NO GI",
-    "Kids"
-   ]
+   "tags": []
   },
   {
    "title": "Open de Marseille",
