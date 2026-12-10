@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:46:15Z",
+ "updated": "2026-12-10T16:10:28Z",
  "sources": [
   "CFJJB",
   "Smoothcomp",
@@ -21,7 +21,7 @@
    ]
   },
   {
-   "title": "Open de Guilherand-Granges",
+   "title": "OPEN DE GUILHERAND-GRANGES",
    "start": "2026-12-12",
    "end": "2026-12-13",
    "city": "Guilherand-Granges",
@@ -85,20 +85,7 @@
    ]
   },
   {
-   "title": "OPEN SOBREVIVER GI & NO-GI 2026",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "city": "MARSEILLE",
-   "venue": "",
-   "source": "Smoothcomp",
-   "url": "https://smoothcomp.com/fr/event/36194",
-   "tags": [
-    "GI",
-    "NO GI"
-   ]
-  },
-  {
-   "title": "Open de Chilly Mazarin",
+   "title": "OPEN DE CHILLY MAZARIN",
    "start": "2026-12-19",
    "end": "2026-12-20",
    "city": "Chilly Mazarin",
@@ -109,6 +96,19 @@
     "GI",
     "NO GI",
     "Kids"
+   ]
+  },
+  {
+   "title": "OPEN SOBREVIVER GI & NO-GI 2026",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
+   "city": "MARSEILLE",
+   "venue": "",
+   "source": "Smoothcomp",
+   "url": "https://smoothcomp.com/fr/event/36194",
+   "tags": [
+    "GI",
+    "NO GI"
    ]
   },
   {
@@ -150,7 +150,7 @@
    ]
   },
   {
-   "title": "Championnat National NOVICES CFJJB / FSASPTT",
+   "title": "CHAMPIONNAT NATIONAL NOVICES CFJJB / FSASPTT",
    "start": "2027-01-30",
    "end": "2027-01-31",
    "city": "Marseille",
@@ -233,7 +233,7 @@
    ]
   },
   {
-   "title": "Open de Bourges",
+   "title": "OPEN DE BOURGES",
    "start": "2027-02-13",
    "end": "2027-02-14",
    "city": "Bourges",
@@ -247,7 +247,7 @@
    ]
   },
   {
-   "title": "Open d'Illkirch",
+   "title": "OPEN D'ILLKIRCH",
    "start": "2027-02-20",
    "end": "2027-02-21",
    "city": "Illkirch-Graffenstaden",
@@ -261,7 +261,7 @@
    ]
   },
   {
-   "title": "Championnat National Master",
+   "title": "CHAMPIONNAT NATIONAL MASTER",
    "start": "2027-02-27",
    "end": "2027-02-28",
    "city": "Antibes",
@@ -274,7 +274,7 @@
    ]
   },
   {
-   "title": "Open de Saint Denis (Île de la Réunion)",
+   "title": "OPEN DE SAINT DENIS (ÎLE DE LA RÉUNION)",
    "start": "2027-02-27",
    "end": "2027-02-27",
    "city": "Saint-Denis",
@@ -288,7 +288,7 @@
    ]
   },
   {
-   "title": "Coupe de France",
+   "title": "COUPE DE FRANCE",
    "start": "2027-03-06",
    "end": "2027-03-07",
    "city": "Verquin",
@@ -302,7 +302,7 @@
    ]
   },
   {
-   "title": "Festival du JJB",
+   "title": "FESTIVAL DU JJB",
    "start": "2027-03-06",
    "end": "2027-03-07",
    "city": "Verquin",
@@ -312,7 +312,7 @@
    "tags": []
   },
   {
-   "title": "Open de Marseille",
+   "title": "OPEN DE MARSEILLE",
    "start": "2027-03-13",
    "end": "2027-03-14",
    "city": "Marseille",
@@ -338,7 +338,7 @@
    ]
   },
   {
-   "title": "Open de Nantes",
+   "title": "OPEN DE NANTES",
    "start": "2027-03-27",
    "end": "2027-03-28",
    "city": "Nantes",
@@ -352,13 +352,13 @@
    ]
   },
   {
-   "title": "Championnat National Kids CFJJB / FSASPTT",
+   "title": "CHAMPIONNAT NATIONAL CFJJB / FSASPTT",
    "start": "2027-04-10",
    "end": "2027-04-11",
    "city": "Paris",
    "venue": "Hall Carpentier",
    "source": "CFJJB",
-   "url": "https://cfjjb.com/competitions/calendrier-competitions",
+   "url": "https://cfjjb.com/competitions/info/fc4edb12-4dc6-4b29-9ce8-8281f45c5488/adulte-nogi",
    "tags": [
     "NO GI",
     "Kids"
@@ -377,7 +377,7 @@
    ]
   },
   {
-   "title": "Open de Bordeaux",
+   "title": "OPEN DE BORDEAUX",
    "start": "2027-04-17",
    "end": "2027-04-18",
    "city": "Bordeaux",
@@ -391,7 +391,7 @@
    ]
   },
   {
-   "title": "Open d'Orleans",
+   "title": "OPEN D'ORLEANS",
    "start": "2027-04-24",
    "end": "2027-04-25",
    "city": "Orléans",
@@ -405,7 +405,7 @@
    ]
   },
   {
-   "title": "Championnat de la Réunion",
+   "title": "CHAMPIONNAT DE LA RÉUNION",
    "start": "2027-04-25",
    "end": "2027-04-25",
    "city": "Saint-Denis",
@@ -419,13 +419,13 @@
    ]
   },
   {
-   "title": "Open de France",
+   "title": "OPEN DE FRANCE",
    "start": "2027-05-01",
    "end": "2027-05-02",
    "city": "Marseille",
    "venue": "Palais des sports",
    "source": "CFJJB",
-   "url": "https://cfjjb.com/competitions/calendrier-competitions",
+   "url": "https://cfjjb.com/competitions/info/598b64c6-95e4-4bfc-be21-f5b52b1b6e39/adulte-gi",
    "tags": [
     "GI",
     "NO GI",
@@ -433,19 +433,20 @@
    ]
   },
   {
-   "title": "Paris Spring IBJJF",
+   "title": "PARIS SPRING INTERNATIONAL OPEN IBJJF",
    "start": "2027-05-08",
    "end": "2027-05-09",
    "city": "Paris",
    "venue": "Stade Coubertin",
    "source": "CFJJB",
-   "url": "https://cfjjb.com/competitions/calendrier-competitions",
+   "url": "https://ibjjf.com/events/paris-spring-international-open-ibjjf-jiu-jitsu-championship-2027",
    "tags": [
-    "GI"
+    "GI",
+    "NO GI"
    ]
   },
   {
-   "title": "Open de Nice",
+   "title": "OPEN DE NICE",
    "start": "2027-05-15",
    "end": "2027-05-16",
    "city": "Nice",
@@ -459,7 +460,7 @@
    ]
   },
   {
-   "title": "Open d'Annemasse",
+   "title": "OPEN D'ANNEMASSE",
    "start": "2027-05-22",
    "end": "2027-05-23",
    "city": "Annemasse",
@@ -473,7 +474,7 @@
    ]
   },
   {
-   "title": "Open de Rouen",
+   "title": "OPEN DE ROUEN",
    "start": "2027-05-29",
    "end": "2027-05-30",
    "city": "",
@@ -499,7 +500,7 @@
    ]
   },
   {
-   "title": "Championnat National CFJJB / FSASPTT",
+   "title": "CHAMPIONNAT NATIONAL CFJJB / FSASPTT",
    "start": "2027-06-12",
    "end": "2027-06-13",
    "city": "Paris",
