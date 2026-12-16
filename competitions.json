@@ -1,77 +1,14 @@
 {
- "updated": "2026-12-10T16:10:28Z",
+ "updated": "2026-12-16T00:45:32Z",
  "sources": [
   "CFJJB",
   "Smoothcomp",
   "France Judo"
  ],
- "errors": [],
+ "errors": [
+  "CFJJB : page bloquée par un défi anti-robot (HTTP 403), liste précédente conservée"
+ ],
  "events": [
-  {
-   "title": "Championnat de France \"Elite\" GI : Adultes & U18 + Open NO-GI",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "city": "Villebon-sur-Yvette",
-   "venue": "",
-   "source": "France Judo",
-   "url": "https://francejujitsu.smoothcomp.com/fr/event/35972",
-   "tags": [
-    "GI",
-    "NO GI"
-   ]
-  },
-  {
-   "title": "OPEN DE GUILHERAND-GRANGES",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "city": "Guilherand-Granges",
-   "venue": "Salle Omnisports",
-   "source": "CFJJB",
-   "url": "https://cfjjb.com/competitions/info/c32b6717-1ef6-4ef6-913e-56c27189090e/adulte-gi",
-   "tags": [
-    "GI",
-    "NO GI",
-    "Kids"
-   ]
-  },
-  {
-   "title": "BIG-BEST IN GRAPPLING",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "city": "Bobigny",
-   "venue": "",
-   "source": "Smoothcomp",
-   "url": "https://francegrappling.smoothcomp.com/fr/event/34917",
-   "tags": [
-    "GI"
-   ]
-  },
-  {
-   "title": "Championnat de France \"Elite\" GI : U16 & U21 + Championnat de France Master GI",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "city": "Villebon-sur-Yvette",
-   "venue": "",
-   "source": "France Judo",
-   "url": "https://francejujitsu.smoothcomp.com/fr/event/36168",
-   "tags": [
-    "GI",
-    "Kids"
-   ]
-  },
-  {
-   "title": "ÉLITE KIDS",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "city": "Bobigny",
-   "venue": "",
-   "source": "Smoothcomp",
-   "url": "https://francegrappling.smoothcomp.com/fr/event/34912",
-   "tags": [
-    "GI",
-    "Kids"
-   ]
-  },
   {
    "title": "NAGA Paris Grappling Championship",
    "start": "2026-12-19",
@@ -182,6 +119,18 @@
    "venue": "",
    "source": "Smoothcomp",
    "url": "https://smoothcomp.com/fr/event/36377",
+   "tags": [
+    "GI"
+   ]
+  },
+  {
+   "title": "GRAND PRIX D’EUROPE 2027– COMBAT JIU JITSU , GRAPPLING, COMBAT COMPLET LIGHT",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "city": "68310 Wittelsheim",
+   "venue": "",
+   "source": "Smoothcomp",
+   "url": "https://smoothcomp.com/fr/event/37009",
    "tags": [
     "GI"
    ]
