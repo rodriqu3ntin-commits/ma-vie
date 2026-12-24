@@ -1,53 +1,12 @@
 {
- "updated": "2026-12-16T00:45:32Z",
+ "updated": "2026-12-24T20:46:15Z",
  "sources": [
   "CFJJB",
   "Smoothcomp",
   "France Judo"
  ],
- "errors": [
-  "CFJJB : page bloquée par un défi anti-robot (HTTP 403), liste précédente conservée"
- ],
+ "errors": [],
  "events": [
-  {
-   "title": "NAGA Paris Grappling Championship",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "city": "Paris",
-   "venue": "",
-   "source": "Smoothcomp",
-   "url": "https://naga.smoothcomp.com/fr/event/34145",
-   "tags": [
-    "GI"
-   ]
-  },
-  {
-   "title": "OPEN DE CHILLY MAZARIN",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "city": "Chilly Mazarin",
-   "venue": "Complexe Sportif Jesse Owens",
-   "source": "CFJJB",
-   "url": "https://cfjjb.com/competitions/info/d289cad0-bc69-4e6f-90c3-8388e71c0b6b/adulte-gi",
-   "tags": [
-    "GI",
-    "NO GI",
-    "Kids"
-   ]
-  },
-  {
-   "title": "OPEN SOBREVIVER GI & NO-GI 2026",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
-   "city": "MARSEILLE",
-   "venue": "",
-   "source": "Smoothcomp",
-   "url": "https://smoothcomp.com/fr/event/36194",
-   "tags": [
-    "GI",
-    "NO GI"
-   ]
-  },
   {
    "title": "Stage de Jiu-Jitsu Brésilien – Préparation au Championnat d’Europe",
    "start": "2026-12-26",
@@ -68,6 +27,18 @@
    "venue": "",
    "source": "Smoothcomp",
    "url": "https://smoothcomp.com/fr/event/35553",
+   "tags": [
+    "GI"
+   ]
+  },
+  {
+   "title": "BIG-BEST IN GRAPPLING",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "city": "Paris",
+   "venue": "",
+   "source": "Smoothcomp",
+   "url": "https://francegrappling.smoothcomp.com/fr/event/37408",
    "tags": [
     "GI"
    ]
@@ -148,6 +119,18 @@
    ]
   },
   {
+   "title": "WN GRAND PRIX JIU-JITSU OPENS - PARIS",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "city": "Paris",
+   "venue": "",
+   "source": "Smoothcomp",
+   "url": "https://smoothcomp.com/fr/event/37387",
+   "tags": [
+    "GI"
+   ]
+  },
+  {
    "title": "Cross Fight Championship 3",
    "start": "2027-02-06",
    "end": "2027-02-06",
@@ -156,18 +139,6 @@
    "source": "Smoothcomp",
    "url": "https://smoothcomp.com/fr/event/37008",
    "tags": []
-  },
-  {
-   "title": "NOVA GP",
-   "start": "2027-02-06",
-   "end": "2027-02-06",
-   "city": "Paris",
-   "venue": "Stade Charlety",
-   "source": "CFJJB",
-   "url": "https://cfjjb.com/competitions/calendrier-competitions",
-   "tags": [
-    "GI"
-   ]
   },
   {
    "title": "Daymat 6 JJB",
@@ -237,6 +208,18 @@
    ]
   },
   {
+   "title": "OSSMOZ CAMP PAWEL JAWORSKI",
+   "start": "2027-03-05",
+   "end": "2027-03-07",
+   "city": "Melun",
+   "venue": "",
+   "source": "Smoothcomp",
+   "url": "https://smoothcomp.com/fr/event/37352",
+   "tags": [
+    "NO GI"
+   ]
+  },
+  {
    "title": "COUPE DE FRANCE",
    "start": "2027-03-06",
    "end": "2027-03-07",
@@ -287,6 +270,19 @@
    ]
   },
   {
+   "title": "OPEN GI & NO-GI ST GENIS POUILLY SOBREVIVER",
+   "start": "2027-03-21",
+   "end": "2027-03-21",
+   "city": "St genis Pouilly",
+   "venue": "",
+   "source": "Smoothcomp",
+   "url": "https://smoothcomp.com/fr/event/37366",
+   "tags": [
+    "GI",
+    "NO GI"
+   ]
+  },
+  {
    "title": "OPEN DE NANTES",
    "start": "2027-03-27",
    "end": "2027-03-28",
@@ -301,11 +297,24 @@
    ]
   },
   {
+   "title": "OPEN FRANCE GI & NO-GI CEJJS 2027",
+   "start": "2027-03-27",
+   "end": "2027-03-28",
+   "city": "MARSEILLE",
+   "venue": "",
+   "source": "Smoothcomp",
+   "url": "https://smoothcomp.com/fr/event/37367",
+   "tags": [
+    "GI",
+    "NO GI"
+   ]
+  },
+  {
    "title": "CHAMPIONNAT NATIONAL CFJJB / FSASPTT",
    "start": "2027-04-10",
    "end": "2027-04-11",
    "city": "Paris",
-   "venue": "Hall Carpentier",
+   "venue": "Halle Carpentier",
    "source": "CFJJB",
    "url": "https://cfjjb.com/competitions/info/fc4edb12-4dc6-4b29-9ce8-8281f45c5488/adulte-nogi",
    "tags": [
@@ -351,6 +360,18 @@
     "GI",
     "NO GI",
     "Kids"
+   ]
+  },
+  {
+   "title": "Underdog Tournament #13",
+   "start": "2027-04-24",
+   "end": "2027-04-24",
+   "city": "Krautergersheim",
+   "venue": "",
+   "source": "Smoothcomp",
+   "url": "https://smoothcomp.com/fr/event/36834",
+   "tags": [
+    "GI"
    ]
   },
   {
@@ -415,7 +436,7 @@
    "city": "Annemasse",
    "venue": "Maison des Sports",
    "source": "CFJJB",
-   "url": "https://cfjjb.com/competitions/calendrier-competitions",
+   "url": "https://cfjjb.com/competitions/info/2ff4ef07-82ec-472e-9bb9-bb2eedb0b7f9/adulte-gi",
    "tags": [
     "GI",
     "NO GI",
@@ -426,10 +447,10 @@
    "title": "OPEN DE ROUEN",
    "start": "2027-05-29",
    "end": "2027-05-30",
-   "city": "",
-   "venue": "",
+   "city": "Rouen",
+   "venue": "Hall Antoine de Saint-Exupery",
    "source": "CFJJB",
-   "url": "https://cfjjb.com/competitions/calendrier-competitions",
+   "url": "https://cfjjb.com/competitions/info/2e4a21c4-fa20-4654-93bb-815c34c8e527/adulte-gi",
    "tags": [
     "GI",
     "NO GI",
